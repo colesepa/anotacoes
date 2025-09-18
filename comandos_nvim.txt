@@ -1,0 +1,130 @@
+Navegação
+
+h → esquerda
+
+l → direita
+
+j → descer
+
+k → subir
+
+0 → início da linha
+
+^ → primeiro caractere não espaço da linha
+
+$ → fim da linha
+
+w → próximo início de palavra
+
+e → fim da palavra
+
+
+b → início da palavra anterior
+
+gg → início do arquivo
+
+G → fim do arquivo
+
+{ / } → pular parágrafo
+
+🔹 Modos de Inserção
+
+i → inserir antes do cursor I → inserir no começo da linha
+
+a → inserir após o cursor
+
+A → inserir no fim da linha
+
+o → nova linha abaixo
+
+O → nova linha acima
+
+🔹 Edição
+
+x → apagar caractere
+
+dd → apagar linha
+
+D → apagar até o fim da linha
+
+yy → copiar (yank) linha
+
+p → colar após o cursor
+
+P → colar antes do cursor
+
+u → desfazer (undo)
+
+Ctrl + r → refazer (redo)
+
+r<char> → substituir caractere
+
+cw → substituir palavra
+
+cc → substituir linha
+
+🔹 Visual
+
+v → visual (caractere)
+
+V → visual (linha)
+
+Ctrl + v → visual em bloco (coluna)
+
+y → copiar seleção
+
+d → apagar seleção
+
+> → identar seleção
+
+< → desidentar seleção
+
+🔹 Busca e Substituição
+
+/texto → busca para frente
+
+?texto → busca para trás
+
+n → próximo resultado
+
+N → resultado anterior
+
+:%s/antigo/novo/g → substitui todas ocorrências no arquivo
+
+🔹 Arquivos e Buffers
+
+:w → salvar
+
+:q → sair
+
+:wq → salvar e sair
+
+:q! → sair sem salvar
+
+:e nome → abrir arquivo
+
+:bn → próximo buffer
+
+:bp → buffer anterior
+
+:bd → fechar buffer atual
+
+🔹 Janelas (splits)
+
+:sp arquivo → split horizontal
+
+:vsp arquivo → split vertical
+
+Ctrl + w, h/j/k/l → mover entre splits
+
+Ctrl + w, q → fechar split
+
+🔹 Macros
+
+q<letra> → começar gravação da macro
+
+<comandos>
+
+q → parar gravação
+
+@<letra> → executar macro

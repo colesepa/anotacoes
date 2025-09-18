@@ -1,0 +1,6 @@
+ESTUDOS BÁSICOS PARA O DENSENVOLVIMENTO EM QT PYTHON COM PYSIDE
+
+Para o desenvolvimento de um aplicativo devemos iniciar pela classe <QApplication>. Essa classe tem como referência a abstraçao interna no sistema, entretanto, ela não representa
+especificamente uma janela. Dessa forma ao roda a classe nada será exibido em tela, caso essa aplicação não tenha "Ferramentas/Coisas" para serem mostrados em tela. 
+
+	Essas coisas tendem a ser os nossos QWIDGETS ou QFRAMES.
